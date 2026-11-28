@@ -1,5 +1,7 @@
 # EcoVision
 
+Here is the link to my dataset that is housed in Google Drive: https://drive.google.com/drive/folders/1bSyPQRmuCjHX4JSgKg6kjQg7vjHHiI9r?usp=sharing. 
+
 This repository documents my process of my custom dataset for waste classification. This dataset features 4 classes, trash, recycling, compost, ewaste/hazardous with equal distibution across all classes. This dataset is  effective by having more constants across the images. For example, fixed height, leveled camera, centered camera, consistent lighting, zoom scope. In addition, the dataset is unique by taking a set of images for an item by changing the rotation of an item. With a moving platform controlled by a motor and raspberry pi zero 2w. This results in precise and accurate rotations of the platform. The data collection system is innovative by having a mostly-automated collection process. Since the only manual part of the data collection process is the setting of an item on the platform, naming the item for the dataset, and setting the item in the right class. 
 
 # Deep Dive
